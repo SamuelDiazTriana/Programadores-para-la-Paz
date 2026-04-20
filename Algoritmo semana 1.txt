@@ -1,0 +1,19 @@
+Algoritmo para compartir información confiable en internet
+
+1.Recepción del contenido:
+Identificar la información, noticia o dato que se desea compartir en redes sociales o plataformas digitales.
+
+2.Rastreo de la fuente original:
+Buscar quién es el autor o la entidad que publica la información para evaluar su credibilidad y trayectoria.
+
+3.Contraste de datos:
+Consultar al menos dos fuentes adicionales e independientes para confirmar que la noticia sea consistente y no un hecho aislado o falso.
+
+4.Examen de actualidad:
+Revisar la fecha de publicación original para asegurar que el contenido sea vigente y no una noticia antigua sacada de contexto para desinformar.
+
+5.Análisis de objetividad:
+Leer el contenido completo (más allá del titular) para verificar que la información sea imparcial y no busque simplemente generar reacciones emocionales o "clickbait".
+
+6.Difusión responsable:
+Una vez superados los filtros anteriores, compartir la información citando la fuente original y, si es posible, añadiendo una breve explicación de por qué es contenido verificado.
